@@ -1,0 +1,22 @@
+{
+  "name": "pdfinch",
+  "version": "0.1.0",
+  "description": "PDFinch — a fast, offline PDF toolkit. Merge, split, convert and clean up PDFs right in your browser. Your files never get uploaded anywhere.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Oskar Walluga",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^4.10.38"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "vite": "^6.0.3",
+    "vite-plugin-pwa": "^0.21.1"
+  }
+}

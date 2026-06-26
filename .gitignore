@@ -1,0 +1,13 @@
+node_modules
+dist
+dist-ssr
+.DS_Store
+src-tauri/target
+*.log
+.env
+.env.*
+.vite
+*.local
+
+# Local harness/preview config
+.claude/
